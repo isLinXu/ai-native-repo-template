@@ -15,9 +15,7 @@
 - [ ] `./scripts/check-template.sh` 通过
 - [ ] `./scripts/verify.sh` 通过
 - [ ] CI（Python 3.10 + 3.12）绿灯
-- [ ] 无 cache / `.verify-passed` 被 git 跟踪
-- [ ] README 示例与文档链接有效
-- [ ] `YOUR_ORG` 占位符已在发布说明中提醒替换
+- [ ] 无 cache / `.verify-passed` / `.cursor/` 被 git 跟踪
 
 ## 添加新模板文件时
 

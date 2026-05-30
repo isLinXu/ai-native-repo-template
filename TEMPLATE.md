@@ -37,8 +37,8 @@ agents:
 |--------|------|------|
 | `python.runtime` | 运行时 PyPI 包 | `requirements.txt` |
 | `python.dev` | 额外开发依赖 | 合并进 `requirements-dev.txt` |
-| `skills.enabled` | 项目 Skills | `.cursor/skills/` |
-| `agents.rules` | Cursor Agent 规则 | `.cursor/rules/` |
+| `skills.enabled` | 项目 Skills | 本地 `.cursor/skills/`（gitignore） |
+| `agents.rules` | Cursor Agent 规则 | 本地 `.cursor/rules/`（gitignore） |
 | `agents.agents_md` | Agent 入口文案 | `AGENTS.md` 标记区域 |
 
 详见 [`template/README.md`](template/README.md)。
@@ -46,10 +46,9 @@ agents:
 ## 必做（发布前）
 
 - [ ] 编辑 `template.config.yaml` 并运行 `./scripts/customize.sh`
-- [ ] 将 README / Issue 模板中的 `YOUR_ORG` 替换为实际 GitHub 组织或用户名
-- [ ] 更新 [`LICENSE`](LICENSE) 版权信息
-- [ ] 运行 `./scripts/setup.sh` 确认环境正常
+- [ ] 运行 `./scripts/setup.sh`（含 `install-hooks.sh`）确认环境正常
 - [ ] 运行 `./scripts/check-template.sh` 确认结构完整
+- [ ] 按需更新 [`LICENSE`](LICENSE) 版权信息
 
 ## 建议（首个迭代）
 

@@ -123,17 +123,9 @@ for marker in project-overview project-skills extra-commands; do
   fi
 done
 
-log_step "Placeholder warnings (non-blocking)..."
-warn_if_placeholder "README.md" "YOUR_ORG"
-warn_if_placeholder ".github/ISSUE_TEMPLATE/config.yml" "YOUR_ORG"
-
 echo ""
 if [[ "$FAILED" -eq 0 ]]; then
-  if [[ "$WARNINGS" -gt 0 ]]; then
-    echo -e "${_C_YELLOW}${_C_BOLD}  ✓ Structure OK (${WARNINGS} placeholder warning(s))${_C_RESET}"
-  else
-    echo -e "${_C_GREEN}${_C_BOLD}  ✓ Template structure OK${_C_RESET}"
-  fi
+  echo -e "${_C_GREEN}${_C_BOLD}  ✓ Template structure OK${_C_RESET}"
   exit 0
 else
   echo -e "${_C_RED}${_C_BOLD}  ✗ Template structure check failed${_C_RESET}"

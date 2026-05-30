@@ -46,5 +46,5 @@ pip install -r requirements-dev.txt
 发布为 GitHub Template 前：
 
 1. Settings → 勾选 **Template repository**
-2. README 中 `YOUR_ORG` 替换为实际组织名
-3. 确认 CI 绿灯
+2. 确认 CI 绿灯
+3. 确认 `./scripts/check-template.sh` 无 blocking 失败

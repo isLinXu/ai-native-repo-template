@@ -188,8 +188,8 @@ repo/
 仓库维护者：
 
 1. **Settings** → 勾选 **Template repository**
-2. 将 README 中 `YOUR_ORG` 替换为实际 GitHub 用户名或组织
-3. 确认 [CI](.github/workflows/verify.yml) 在 main 分支通过
+2. 确认 [CI](.github/workflows/verify.yml) 在 main 分支通过
+3. 派生新项目时按 [`TEMPLATE.md`](TEMPLATE.md) 完成定制
 
 ## 参考资料
 

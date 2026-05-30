@@ -10,7 +10,7 @@
 | 1 | 读 [`AGENTS.md`](../AGENTS.md) — 命令、原则、禁止事项 | 2 min |
 | 2 | 浏览 [`architecture.md`](architecture.md) + [`conventions.md`](conventions.md) | 2 min |
 | 3 | 了解 [`hooks/README.md`](../hooks/README.md) — 运行时约束 | 1 min |
-| 4 | 运行 `./scripts/verify.sh` — 确认环境 | 1 min |
+| 4 | 运行 `./scripts/setup.sh` 或 `./scripts/install-hooks.sh` + `./scripts/verify.sh` | 1 min |
 
 ## 协作闭环
 
