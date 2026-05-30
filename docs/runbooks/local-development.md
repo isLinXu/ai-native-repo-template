@@ -46,7 +46,7 @@ chmod +x scripts/*.sh
 | `pytest: command not found` | `pip install -r requirements-dev.txt` 或 `./scripts/setup.sh` |
 | `Permission denied` on scripts | `chmod +x scripts/*.sh` |
 | 测试失败 | 读失败输出，修复后重跑 `./scripts/verify.sh` |
-| hooks 不生效 | 确认 Cursor 已加载 `.cursor/hooks.json`，必要时重启 Cursor |
+| hooks 不生效 | 运行 `./scripts/install-hooks.sh`，确认 `.cursor/hooks.json` 已生成，必要时重启 Cursor |
 | ruff/mypy 跳过 | 确认已安装 dev 依赖：`pip install -r requirements-dev.txt` |
 
 ## Agent 注意事项

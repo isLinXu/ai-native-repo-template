@@ -61,7 +61,7 @@ agents:
 
 ## 可选（按需）
 
-- [ ] 调整 [`.cursor/hooks.json`](.cursor/hooks.json) 约束规则
+- [ ] 调整 [`hooks/cursor/hooks.json`](hooks/cursor/hooks.json) 约束规则
 - [ ] 在 [`prompts/`](prompts/) 添加团队高频工作流
 - [ ] 移除 `scripts/check-template.sh`（非模板仓库可不需要）
 
@@ -73,7 +73,7 @@ agents:
 | `template.config.yaml` | 定制配置源 |
 | `scripts/customize.sh` | 应用定制 |
 | `scripts/verify.sh` | 确定性验证出口 |
-| `hooks/` + `.cursor/hooks/` | 运行时约束 |
+| `hooks/` + `hooks/cursor/` | 运行时约束（源文件） |
 
 ## 扩展指南
 

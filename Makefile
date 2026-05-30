@@ -9,6 +9,9 @@ setup: ## 一键初始化开发环境
 customize: ## 应用 template.config.yaml（skills/agents/依赖）
 	@./scripts/customize.sh
 
+hooks: ## 安装 Cursor hooks 到本地 .cursor/
+	@./scripts/install-hooks.sh
+
 dev: ## 运行示例应用
 	@./scripts/dev.sh
 

@@ -28,6 +28,9 @@ log_ok "Base dependencies installed"
 log_step "Applying template.config.yaml..."
 "${ROOT}/scripts/customize.sh"
 
+log_step "Installing Cursor hooks (local)..."
+"${ROOT}/scripts/install-hooks.sh"
+
 log_step "Syncing dependencies after customize..."
 pip install -q -r "${ROOT}/requirements-dev.txt"
 if grep -vE '^\s*($|#)' "${ROOT}/requirements.txt" | grep -q .; then
@@ -38,7 +41,7 @@ else
 fi
 
 log_step "Making scripts executable..."
-chmod +x "${ROOT}"/scripts/*.sh "${ROOT}"/scripts/lib/*.sh "${ROOT}"/.cursor/hooks/*.sh 2>/dev/null || true
+chmod +x "${ROOT}"/scripts/*.sh "${ROOT}"/scripts/lib/*.sh "${ROOT}"/hooks/cursor/*.sh 2>/dev/null || true
 log_ok "Scripts ready"
 
 echo ""

@@ -99,11 +99,11 @@ AGENTS.md → docs/ → specs/ → prompts/ → hooks/ → scripts/tests/
 （未启用项目 skill — 在 `template.config.yaml` 的 `skills.enabled` 中配置）
 <!-- template:project-skills:end -->
 
-Skills 源文件位于 [`template/skills/`](template/skills/)，由 `customize.sh` 安装到 `.cursor/skills/`。
+Skills 源文件位于 [`template/skills/`](template/skills/)，由 `customize.sh` 安装到本地 `.cursor/skills/`（gitignore）。
 
 ## 项目 Agent Rules
 
-Cursor 规则位于 [`.cursor/rules/`](.cursor/rules/)（由 `template.config.yaml` 的 `agents.rules` 生成）。
+Cursor 规则由 `template.config.yaml` 的 `agents.rules` 生成，输出到本地 `.cursor/rules/`（gitignore）。
 
 ## 扩展命令
 

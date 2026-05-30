@@ -1,3 +1,6 @@
+# Cursor — 本地 IDE 配置（不提交到 Git）
+.cursor/
+
 # Python
 __pycache__/
 *.py[cod]

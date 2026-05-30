@@ -70,29 +70,37 @@ require_path "specs/active"
 require_path "specs/archived"
 require_path "prompts/code-review.md"
 require_path "hooks/README.md"
-require_path ".cursor/hooks.json"
+require_path "hooks/cursor/hooks.json"
 require_path "src"
 require_path "tests"
 require_path "template/skills/project-conventions/SKILL.md"
 require_path "template/agents/rules/python-core.mdc"
 
 log_step "Scripts..."
-for script in setup customize dev test lint format typecheck verify clean check-template; do
+for script in setup customize install-hooks dev test lint format typecheck verify clean check-template; do
   require_executable "scripts/${script}.sh"
 done
 require_executable "scripts/lib/common.sh"
 
-log_step "Cursor hooks..."
+log_step "Cursor hooks (source)..."
 for hook in session-start-reminder block-dangerous-commands after-edit-reminder stop-verify-reminder; do
-  require_executable ".cursor/hooks/${hook}.sh"
+  require_executable "hooks/cursor/${hook}.sh"
 done
 
 log_step "Hooks JSON validity..."
-if python3 -c "import json; json.load(open('.cursor/hooks.json'))" 2>/dev/null; then
-  log_ok "hooks.json is valid JSON"
+if python3 -c "import json; json.load(open('hooks/cursor/hooks.json'))" 2>/dev/null; then
+  log_ok "hooks/cursor/hooks.json is valid JSON"
 else
-  log_fail "hooks.json is invalid"
+  log_fail "hooks/cursor/hooks.json is invalid"
   FAILED=1
+fi
+
+log_step "No .cursor/ tracked in git..."
+if git ls-files 2>/dev/null | grep -qE '(^|/)\.cursor(/|$)'; then
+  log_fail ".cursor/ must not be tracked — use hooks/cursor/ + install-hooks.sh"
+  FAILED=1
+else
+  log_ok ".cursor/ not tracked"
 fi
 
 log_step "No tracked cache artifacts..."

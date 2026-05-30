@@ -65,7 +65,7 @@ python:
 2. **更新** `requirements-dev.txt` / `package.json` / `go.mod` 等依赖文件
 3. **更新** `AGENTS.md` 命令表与 `docs/conventions.md`
 4. **更新** `.github/workflows/verify.yml` 安装步骤
-5. **调整** `.cursor/hooks/after-edit-reminder.sh` 中的文件扩展名匹配
+5. **调整** `hooks/cursor/after-edit-reminder.sh` 中的文件扩展名匹配
 
 ### verify.sh 扩展模式
 
@@ -82,8 +82,9 @@ run_step "Test"       "${ROOT}/scripts/test.sh"
 
 ## 添加 Hook
 
-1. 在 `.cursor/hooks/` 创建脚本（必须 `chmod +x`）
-2. 在 `.cursor/hooks.json` 注册事件
+1. 在 `hooks/cursor/` 创建脚本
+2. 在 `hooks/cursor/hooks.json` 注册事件
+3. 运行 `./scripts/install-hooks.sh`
 3. 更新 [`hooks/README.md`](../hooks/README.md)
 4. 运行 `./scripts/check-template.sh` 确认结构
 

@@ -16,8 +16,7 @@
 <p align="center">
   <a href="AGENTS.md">AGENTS.md</a> ·
   <a href="docs/onboarding-for-agents.md">Agent 上手</a> ·
-  <a href="CONTRIBUTING.md">贡献指南</a> ·
-  <a href="https://mp.weixin.qq.com/s/M39SqlxA_AXuJW2UfXZIBw">原文方法论</a>
+  <a href="CONTRIBUTING.md">贡献指南</a>
 </p>
 
 ---
@@ -25,8 +24,6 @@
 AI-native 仓库不是「多放几个 Prompt」，而是把**隐性工程上下文**变成 Agent 能稳定读取的资产。
 
 ## 六层结构
-
-![六层结构](docs/images/six-layer-structure.png)
 
 ```mermaid
 flowchart TB
@@ -54,8 +51,6 @@ flowchart TB
 > **上下文解释方向，hooks 约束行动，scripts/tests 给出验证出口。**
 
 ## 协作闭环
-
-![协作闭环](docs/images/collaboration-loop.png)
 
 ```mermaid
 flowchart LR
@@ -93,8 +88,8 @@ git clone <your-new-repo-url> && cd <your-new-repo>
 | 配置 | 说明 |
 |------|------|
 | `python.runtime` / `python.dev` | PyPI 运行时与开发依赖 |
-| `skills.enabled` | 安装到 `.cursor/skills/` |
-| `agents.rules` | 安装到 `.cursor/rules/` |
+| `skills.enabled` | 安装到本地 `.cursor/skills/`（gitignore） |
+| `agents.rules` | 安装到本地 `.cursor/rules/`（gitignore） |
 
 详见 [`template/README.md`](template/README.md) 与 [`template.config.example.yaml`](template.config.example.yaml)。
 
@@ -153,14 +148,12 @@ repo/
 │   ├── onboarding-for-agents.md
 │   ├── decisions/         # ADR
 │   ├── runbooks/
-│   └── images/
 ├── specs/                 # 任务规格
 │   ├── templates/
 │   ├── active/
 │   └── archived/
 ├── prompts/               # 可复用 AI 工作流
-├── hooks/                 # 约束层说明
-├── .cursor/               # Cursor hooks 配置
+├── hooks/                 # 约束层说明 + cursor/ 源文件
 ├── scripts/               # 验证脚本
 │   └── lib/common.sh      # 共享工具
 ├── src/                   # 源代码
@@ -202,7 +195,6 @@ repo/
 
 | 资源 | 链接 |
 |------|------|
-| 方法论原文 | [微信公众号文章](https://mp.weixin.qq.com/s/M39SqlxA_AXuJW2UfXZIBw) |
 | AGENTS.md 开放格式 | [agents.md](https://agents.md) |
 | Cursor Hooks | [文档](https://cursor.com/docs/agent/hooks) |
 | Claude Code Hooks | [文档](https://code.claude.com/docs/en/hooks) |

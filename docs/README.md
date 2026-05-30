@@ -21,13 +21,6 @@
 2. **保持新鲜** — 架构变更时同步更新相关文档
 3. **一处真相** — 同一概念只在一处详细定义，其他地方链接引用
 
-## 视觉参考
-
-| 图 | 说明 |
-|----|------|
-| [six-layer-structure.png](images/six-layer-structure.png) | 六层结构总览 |
-| [collaboration-loop.png](images/collaboration-loop.png) | 人机协作闭环 |
-
 ## 维护 checklist
 
 - [ ] 新增模块 → 更新 `architecture.md`

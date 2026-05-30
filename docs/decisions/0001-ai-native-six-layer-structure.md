@@ -33,5 +33,4 @@
 
 ## 参考
 
-- AI-native 仓库组织方法论（微信公众号文章）
 - https://github.com/agentsmd/agents.md

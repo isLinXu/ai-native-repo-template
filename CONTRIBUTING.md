@@ -30,7 +30,7 @@ pip install -r requirements-dev.txt
 |----------|----------|
 | 新增目录/模块 | `docs/architecture.md` + `AGENTS.md` 阅读顺序 |
 | 编码规范变更 | `docs/conventions.md` |
-| 新增 hook | `hooks/README.md` + `.cursor/hooks.json` |
+| 新增 hook | `hooks/README.md` + `hooks/cursor/hooks.json` |
 | 新增脚本 | `AGENTS.md` 命令表 + `docs/runbooks/local-development.md` |
 | 架构决策 | `docs/decisions/` 新增 ADR |
 
