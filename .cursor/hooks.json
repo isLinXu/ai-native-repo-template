@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": ".cursor/hooks/session-start-reminder.sh"
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "command": ".cursor/hooks/block-dangerous-commands.sh",
+        "failClosed": false
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": ".cursor/hooks/after-edit-reminder.sh"
+      }
+    ],
+    "stop": [
+      {
+        "command": ".cursor/hooks/stop-verify-reminder.sh",
+        "loop_limit": 1
+      }
+    ]
+  }
+}
