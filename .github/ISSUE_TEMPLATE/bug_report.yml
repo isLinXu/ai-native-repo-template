@@ -1,0 +1,51 @@
+name: Bug Report
+description: 报告一个问题或异常行为
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先运行 `./scripts/verify.sh` 确认是否为环境问题。
+        Agent 排查可参考 [`prompts/bug-investigation.md`](../prompts/bug-investigation.md)。
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰简洁地描述问题
+      placeholder: 发生了什么？期望是什么？
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 如何稳定复现
+      placeholder: |
+        1. 运行 '...'
+        2. 执行 '...'
+        3. 看到错误
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境信息
+      description: OS、Python 版本等
+      placeholder: |
+        - OS: macOS / Ubuntu / Windows
+        - Python: 3.12
+        - 分支: main
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: verify
+    attributes:
+      label: 验证状态
+      options:
+        - label: 我已运行 `./scripts/verify.sh`
+          required: false

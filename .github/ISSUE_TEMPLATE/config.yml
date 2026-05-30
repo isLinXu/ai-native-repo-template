@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Agent 入口文档
+    url: https://github.com/isLinXu/ai-native-repo-template/blob/main/AGENTS.md
+    about: AI Agent 请从这里开始
+  - name: 贡献指南
+    url: https://github.com/isLinXu/ai-native-repo-template/blob/main/CONTRIBUTING.md
+    about: 人类开发者贡献流程
