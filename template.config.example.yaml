@@ -1,0 +1,33 @@
+# AI-Native 模板定制配置（完整示例）
+# 复制为 template.config.yaml 或合并所需段落，然后运行 ./scripts/customize.sh
+
+version: 1
+
+project:
+  name: my-awesome-app
+  description: |
+    面向内部 API 的 AI-native 服务项目。
+    Agent 负责实现 src/ 下的业务逻辑并维护测试。
+
+python:
+  runtime:
+    - pydantic>=2.0
+    - httpx>=0.27
+  dev:
+    - pytest-cov>=4.0
+    - types-requests
+
+skills:
+  enabled:
+    - project-conventions
+
+agents:
+  rules:
+    - python-core
+  agents_md:
+    overview: |
+      **My Awesome App** — 内部 API 服务。
+      核心模块在 `src/app/`，Agent 改动后必须跑 `./scripts/verify.sh`。
+    extra_commands:
+      - name: 应用模板定制
+        command: ./scripts/customize.sh

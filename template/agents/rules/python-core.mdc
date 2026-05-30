@@ -1,0 +1,26 @@
+---
+description: Python core standards — naming, typing, and error handling for this repo
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Python Core Standards
+
+Apply when editing Python files in this repository.
+
+## Style
+
+- Follow `docs/conventions.md`
+- Prefer type hints on public functions
+- Use `raise ValueError(...)` with clear messages for invalid input
+
+## Testing
+
+- Mirror `src/` structure under `tests/`
+- Name tests `test_<expected_behavior>`
+- Run `./scripts/verify.sh` before completing tasks
+
+## Do Not
+
+- Add runtime dependencies without updating `template.config.yaml` and running `./scripts/customize.sh`
+- Skip verification with "should work"

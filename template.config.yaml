@@ -1,0 +1,31 @@
+# AI-Native 模板定制配置
+# 编辑本文件后运行: ./scripts/customize.sh
+# 完整示例: template.config.example.yaml
+# 文档: template/README.md
+
+version: 1
+
+project:
+  name: ai-native-repo-template
+  description: AI-native 仓库模板 — Agent 看得懂、改得动、验得过
+
+python:
+  runtime: []
+  dev: []
+
+skills:
+  enabled: []
+
+agents:
+  rules: []
+  agents_md:
+    overview: |
+      这是 **AI-native 仓库模板**，演示六层协作结构：
+
+      ```
+      AGENTS.md → docs/ → specs/ → prompts/ → hooks/ → scripts/tests/
+      ```
+
+      示例代码为最小 Python 模块（`src/app/greet.py`），便于快速验证模板可用性。
+      从 Template 派生新项目时，请编辑本文件并重新运行 `./scripts/customize.sh`。
+    extra_commands: []
