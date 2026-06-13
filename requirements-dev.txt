@@ -2,6 +2,6 @@
 # Includes base template dev tools + python.dev from config
 
 pytest>=9.0.3
-ruff>=0.15.16
+ruff>=0.15.17
 mypy>=2.1.0
 pyyaml>=6.0.3
